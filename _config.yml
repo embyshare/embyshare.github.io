@@ -1,4 +1,15 @@
-theme: jekyll-theme-cayman
+
+# Site information
+title: "EmbyShares"
+description: "An independent directory of Plex, Emby, and Jellyfin media server providers."
+
+# Theme
 remote_theme: pages-themes/slate@v0.2.0
-title: [Emby Shares]
-description: [A List of plex and emby shares]
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
+
+# Site settings
+show_downloads: false
+google_analytics:
